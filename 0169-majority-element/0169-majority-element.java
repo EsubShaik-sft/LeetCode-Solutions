@@ -11,9 +11,7 @@ class Solution {
                 count =1;
                 maj = nums[i];
             }
-            else if(nums[i]==maj){
-                count++;
-            }
+            
             else{
                 count--;
             }

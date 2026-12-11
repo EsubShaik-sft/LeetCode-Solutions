@@ -4,7 +4,7 @@ class Solution {
         int first = -1;
         int low = 0;
         int high = n-1;
-        ArrayList<Integer> li = new ArrayList<>();
+        
         while(low<=high){
             int mid = (low+high)/2;
             if(nums[mid]==target){
